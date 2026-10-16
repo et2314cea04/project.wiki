@@ -91,9 +91,6 @@
 
 Доска: [StudyPulse Board](https://github.com/users/et2314cea04/projects/1), подключена к репозиторию.
 
-<img width="1920" height="788" alt="2026-10-16_08-11-32" src="https://github.com/user-attachments/assets/05ea0ea8-7bc6-464a-a850-c7548cf8d12f" />
-
-
 ### Статусы
 | Статус | Смысл |
 |---|---|
