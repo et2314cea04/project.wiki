@@ -12,6 +12,7 @@
 - [[Requirements]]
 - [[Non-functional-requirements]]
 - [[Architecture]]
+- [[WBS]]
 
 ## Эксперты, участвовавшие в оценке
 1. Чиченкова Елена — автор проекта
