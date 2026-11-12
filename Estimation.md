@@ -59,7 +59,12 @@ E = (O + 4M + P) / 6, σ = (P − O) / 6.
 **Сжатие расписания:** crashing — подключить одногруппницу к тестам и развёртыванию; fast tracking — писать тесты (#17) параллельно с завершением #14.
 **Ограничение:** проект выполняет один человек, поэтому «параллельные» задачи на практике идут последовательно; срок майлстоуна выбран с запасом.
 
-## Ссылки
+## Календарный план
 
+Даты Start date и Target date выведены из критического пути: старт проекта 13.11.2026, критическая цепочка заканчивается 25.11.2026, затем #19 и буфер времени в 2 дня. Срок майлстоуна MVP перенесён на 28.11.2026. Release-1 (срок 09.12.2026) и Release-2 (срок 23.12.2026) укладываются в плановые даты с запасом. Полный план виден на [Road Map] .
+
+## Ссылки
+- Project: https://github.com/et2314cea04/project/wiki/Estimation
+- Roadmap: 
 - Задачи критического пути: [#10](https://github.com/et2314cea04/project/issues/10), [#11](https://github.com/et2314cea04/project/issues/11), [#13](https://github.com/et2314cea04/project/issues/13), [#14](https://github.com/et2314cea04/project/issues/14), [#17](https://github.com/et2314cea04/project/issues/17), [#18](https://github.com/et2314cea04/project/issues/18), [#19](https://github.com/et2314cea04/project/issues/19)
 - [Главная страница Wiki](https://github.com/et2314cea04/project/wiki)
