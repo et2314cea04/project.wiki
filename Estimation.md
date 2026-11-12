@@ -62,7 +62,5 @@ E = (O + 4M + P) / 6, σ = (P − O) / 6.
 
 ## Ссылки
 
-- GitHub Project: <ВСТАВЬТЕ ССЫЛКУ НА ВАШ PROJECT>
-- Road Map (timeline view): <ВСТАВЬТЕ ССЫЛКУ НА ВКЛАДКУ Road Map>
 - Задачи критического пути: [#10](https://github.com/et2314cea04/project/issues/10), [#11](https://github.com/et2314cea04/project/issues/11), [#13](https://github.com/et2314cea04/project/issues/13), [#14](https://github.com/et2314cea04/project/issues/14), [#17](https://github.com/et2314cea04/project/issues/17), [#18](https://github.com/et2314cea04/project/issues/18), [#19](https://github.com/et2314cea04/project/issues/19)
 - [Главная страница Wiki](https://github.com/et2314cea04/project/wiki)
