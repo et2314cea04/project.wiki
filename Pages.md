@@ -2,8 +2,8 @@
 
 Пользовательская документация проекта **StudyPulse** опубликована на GitHub Pages.
 
-- **Сайт документации:** <ВСТАВЬТЕ ССЫЛКУ, обычно https://et2314cea04.github.io/project/>
-- **Пример зелёного прогона в Actions:** <ВСТАВЬТЕ ССЫЛКУ НА УСПЕШНЫЙ ЗАПУСК WORKFLOW>
+- **Сайт документации:**  https://et2314cea04.github.io/project/
+- **Пример зелёного прогона в Actions:** 
 - **Workflow:** [.github/workflows/pages.yml](https://github.com/et2314cea04/project/blob/main/.github/workflows/pages.yml)
 
 ## Страницы документации (папка `docs/`)
